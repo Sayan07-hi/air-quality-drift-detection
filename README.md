@@ -55,7 +55,7 @@ The primary focus is on **PM2.5**, alongside other available pollutants and mete
 
 The original datasets are hosted on Google Drive because of their large file sizes.
 
-**[Access Research Datasets – Google Drive](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)**
+*Link is under the datasets folder*
 
 The datasets currently under consideration include:
 
